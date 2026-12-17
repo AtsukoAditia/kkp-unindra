@@ -208,18 +208,6 @@ public class FormMenuUtama extends javax.swing.JFrame {
         miBackupDb.addActionListener(e -> backupDatabase());
         menuSistem.add(miBackupDb);
 
-        javax.swing.JMenuItem miPanduan = new javax.swing.JMenuItem();
-        miPanduan.setFont(new java.awt.Font("Segoe UI", 0, 13));
-        miPanduan.setText("  Buku Panduan (Tutorial)");
-        miPanduan.addActionListener(e -> openForm(new FormPanduan()));
-        menuSistem.add(miPanduan);
-
-        javax.swing.JMenuItem miPanduanPdf = new javax.swing.JMenuItem();
-        miPanduanPdf.setFont(new java.awt.Font("Segoe UI", 0, 13));
-        miPanduanPdf.setText("  Buka Panduan PDF");
-        miPanduanPdf.addActionListener(e -> FormPanduan.bukaPdf());
-        menuSistem.add(miPanduanPdf);
-
         miTentang.setFont(new java.awt.Font("Segoe UI", 0, 13));
         miTentang.setText("  Tentang Aplikasi");
         miTentang.addActionListener(new java.awt.event.ActionListener() {
@@ -253,6 +241,24 @@ public class FormMenuUtama extends javax.swing.JFrame {
         menuJendela.add(miTutupSemua);
 
         menuBar.add(menuJendela);
+
+        javax.swing.JMenu menuBantuan = new javax.swing.JMenu();
+        menuBantuan.setFont(new java.awt.Font("Segoe UI", 1, 13));
+        menuBantuan.setText("  Bantuan  ");
+
+        javax.swing.JMenuItem miPanduan = new javax.swing.JMenuItem();
+        miPanduan.setFont(new java.awt.Font("Segoe UI", 0, 13));
+        miPanduan.setText("  Buku Panduan (Tutorial)");
+        miPanduan.addActionListener(e -> openForm(new FormPanduan()));
+        menuBantuan.add(miPanduan);
+
+        javax.swing.JMenuItem miPanduanPdf = new javax.swing.JMenuItem();
+        miPanduanPdf.setFont(new java.awt.Font("Segoe UI", 0, 13));
+        miPanduanPdf.setText("  Buka Panduan PDF");
+        miPanduanPdf.addActionListener(e -> FormPanduan.bukaPdf());
+        menuBantuan.add(miPanduanPdf);
+
+        menuBar.add(menuBantuan);
 
         menuKeluar.setFont(new java.awt.Font("Segoe UI", 1, 13));
         menuKeluar.setText("  Keluar  ");
