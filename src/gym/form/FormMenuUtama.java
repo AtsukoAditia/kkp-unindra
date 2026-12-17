@@ -86,6 +86,7 @@ public class FormMenuUtama extends javax.swing.JFrame {
             case "penjualan": openForm(new FormPenjualanProduk()); break;
             case "pengeluaran": openForm(new FormPengeluaran()); break;
             case "user": openForm(new FormManajemenUser()); break;
+            case "panduan": openForm(new FormPanduan()); break;
             case "lap_member": new LaporanMember().setVisible(true); break;
             case "lap_trainer": new LaporanTrainer().setVisible(true); break;
             case "lap_paket": new LaporanPaketMembership().setVisible(true); break;
@@ -206,6 +207,18 @@ public class FormMenuUtama extends javax.swing.JFrame {
         miBackupDb.setText("  Backup Database (.sql)");
         miBackupDb.addActionListener(e -> backupDatabase());
         menuSistem.add(miBackupDb);
+
+        javax.swing.JMenuItem miPanduan = new javax.swing.JMenuItem();
+        miPanduan.setFont(new java.awt.Font("Segoe UI", 0, 13));
+        miPanduan.setText("  Buku Panduan (Tutorial)");
+        miPanduan.addActionListener(e -> openForm(new FormPanduan()));
+        menuSistem.add(miPanduan);
+
+        javax.swing.JMenuItem miPanduanPdf = new javax.swing.JMenuItem();
+        miPanduanPdf.setFont(new java.awt.Font("Segoe UI", 0, 13));
+        miPanduanPdf.setText("  Buka Panduan PDF");
+        miPanduanPdf.addActionListener(e -> FormPanduan.bukaPdf());
+        menuSistem.add(miPanduanPdf);
 
         miTentang.setFont(new java.awt.Font("Segoe UI", 0, 13));
         miTentang.setText("  Tentang Aplikasi");

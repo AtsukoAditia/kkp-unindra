@@ -74,6 +74,7 @@ public class PanelSidebar extends JPanel {
         boolean isResep = "Resepsionis".equalsIgnoreCase(role);
 
         addItem(listPanel, "dashboard", "  Dashboard Home", new Color(46, 204, 113));
+        addItem(listPanel, "panduan", "  Panduan Penggunaan", new Color(22, 160, 133));
 
         if (isAdmin || isResep) {
             JPanel secMaster = addCollapsibleSection("MASTER DATA", false);
