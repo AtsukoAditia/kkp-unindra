@@ -1,4 +1,5 @@
 build/
+dist/jre/
 nbproject/private/
 *.log
 *.tmp
